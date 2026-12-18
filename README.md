@@ -1,5 +1,9 @@
 # Online Food Ordering System — Kubernetes Deployment & Monitoring (Set B)
 
+- **Student Name:** Aditya Tyagi
+- **University Roll No:** 202401100400018
+- **Branch / Section:** CSEAIML A
+
 End-to-end containerization, Kubernetes deployment, and Prometheus/Grafana observability for the **Online Food Ordering System** (Angular 18 + Java 17 Spring Boot 3.3.5 + MySQL 8.0).
 
 ---
