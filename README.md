@@ -3,6 +3,8 @@
 - **Student Name:** Aditya Tyagi
 - **University Roll No:** 202401100400018
 - **Branch / Section:** CSEAIML A
+- **Forked Repository:** https://github.com/KatMalware/SSED-ESE-Set-B
+- **Pull Request:** https://github.com/atindeRR/SSED-ESE-Set-B/pull/122
 
 End-to-end containerization, Kubernetes deployment, and Prometheus/Grafana observability for the **Online Food Ordering System** (Angular 18 + Java 17 Spring Boot 3.3.5 + MySQL 8.0).
 
